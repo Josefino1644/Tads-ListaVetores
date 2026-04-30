@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(189, 241, 241);
+}
+h1{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+    font-size: 70px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(5, 250px); 
+  gap: 15px;
+  justify-content: center;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  aspect-ratio: 1 / 1; 
+
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+
+  background-color: #113051;
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+.card:hover {
+  background-color: #195498;
+  transform: scale(1.05);
+}
+
+button{
+  margin: 30px;
+  transform:scale(1.5);
+}
